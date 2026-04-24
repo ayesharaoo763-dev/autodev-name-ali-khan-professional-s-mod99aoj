@@ -1,0 +1,1 @@
+const hamburgerMenu = document.querySelector('.hamburger-menu'); const nav = document.querySelector('nav'); hamburgerMenu.addEventListener('click', () => { nav.classList.toggle('active'); }); const learnMoreButton = document.querySelector('button'); learnMoreButton.addEventListener('click', () => { window.location.href = '#about'; });
